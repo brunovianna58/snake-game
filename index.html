@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo da Cobrinha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="panel">
+      <p class="eyebrow">Arcade neon</p>
+      <h1>Jogo da Cobrinha</h1>
+      <p class="subtitle">Use as setas do teclado ou os botões na tela para crescer, ouvir os efeitos sonoros e avançar pela campanha.</p>
+
+      <div class="stats">
+        <article class="stat-card">
+          <span class="stat-label">Pontuação</span>
+          <strong id="score">0</strong>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">Recorde</span>
+          <strong id="record">0</strong>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">Nível</span>
+          <strong id="level">1</strong>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">Estado</span>
+          <strong id="state">Pronto</strong>
+        </article>
+        <article class="stat-card stat-card-wide">
+          <span class="stat-label">Fase</span>
+          <strong id="phase-name">Broto Neon</strong>
+          <small id="phase-goal">Meta: 5 frutas</small>
+        </article>
+      </div>
+
+      <div class="buttons">
+        <button class="start-btn" id="start-btn" type="button">Jogar</button>
+        <button class="pause-btn" id="pause-btn" type="button">Pausar</button>
+        <button class="sound-btn" id="sound-btn" type="button">Som ligado</button>
+        <button class="reset-btn" id="restart-btn" type="button">Reiniciar</button>
+        <button class="record-btn" id="record-btn" type="button">Zerar recorde</button>
+      </div>
+
+      <p class="hint" id="status">Pressione jogar para começar.</p>
+    </section>
+
+    <section class="board-wrap">
+      <canvas id="game" width="400" height="400" aria-label="Tabuleiro do jogo da cobrinha"></canvas>
+
+      <div class="controls" aria-label="Controles na tela">
+        <button class="control-btn control-up" data-direction="up" type="button">Cima</button>
+        <button class="control-btn control-left" data-direction="left" type="button">Esq</button>
+        <button class="control-btn control-down" data-direction="down" type="button">Baixo</button>
+        <button class="control-btn control-right" data-direction="right" type="button">Dir</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
